@@ -69,3 +69,4 @@ Texture lets you combine multiple layers at once, so a vinyl bed, tape hiss, and
 Devious Machines Texture is a commercial plugin by Devious Machines Ltd, a UK producer-led label. Windows is a trademark of Microsoft Corporation. This page is an independent quick-start reference and is not affiliated with either company.
 
 <!-- m:d5f0477ed3 -->
+
